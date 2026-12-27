@@ -1,0 +1,10 @@
+{
+  "schema": "auditsprite_box_readonly_approval_v2",
+  "approval_ref": null,
+  "sprite_name": "auditsprite-demo",
+  "organization": null,
+  "connection_id": null,
+  "box_file_id": null,
+  "fixture_path": "auditsprite-fixture.json",
+  "fixture_sha256": "ebf1d6deca9d2aada2cc7cf96f8f0cd12b46853a7270ddf5de37b7110f01ac7e"
+}

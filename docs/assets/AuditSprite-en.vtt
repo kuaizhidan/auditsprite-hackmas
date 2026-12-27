@@ -1,0 +1,101 @@
+WEBVTT
+
+1
+00:00:00.098 --> 00:00:02.629
+This ledger says ¥178.
+
+2
+00:00:03.018 --> 00:00:04.850
+It should say ¥110.
+
+3
+00:00:05.297 --> 00:00:07.007
+Can you spot the extra ¥68?
+
+4
+00:00:07.633 --> 00:00:08.778
+Three synthetic entries.
+
+5
+00:00:09.025 --> 00:00:11.542
+¥42, ¥68, and ¥68 again.
+
+6
+00:00:12.077 --> 00:00:14.754
+The two B receipts have the same ID and amount.
+
+7
+00:00:15.207 --> 00:00:17.746
+AuditSprite marks the duplicate instead of deleting it.
+
+8
+00:00:18.317 --> 00:00:19.303
+Subtract ¥68.
+
+9
+00:00:19.550 --> 00:00:20.751
+¥110.
+
+10
+00:00:21.173 --> 00:00:23.351
+The original mistake stays in the audit trail.
+
+11
+00:00:23.888 --> 00:00:28.084
+Here is our real product, shown as a recorded replay, not a live connection.
+
+12
+00:00:28.560 --> 00:00:30.594
+Every correction links back to its evidence.
+
+13
+00:00:31.129 --> 00:00:35.349
+The private Fly Sprite actually retrieved the file through the official Box connector.
+
+14
+00:00:35.759 --> 00:00:38.193
+One read succeeded, in just under a second.
+
+15
+00:00:38.616 --> 00:00:42.072
+264 bytes, with the fixture checksum matched.
+
+16
+00:00:42.596 --> 00:00:44.098
+An earlier read timed out.
+
+17
+00:00:44.252 --> 00:00:46.386
+No verified bytes, no success claimed.
+
+18
+00:00:46.775 --> 00:00:48.482
+That failure stays in the history.
+
+19
+00:00:48.995 --> 00:00:51.194
+The synthetic file was uploaded manually.
+
+20
+00:00:51.548 --> 00:00:55.322
+This is a read-only audit, and automatic write-back has not been tested.
+
+21
+00:00:55.770 --> 00:00:57.691
+Initial independent review was on hold;
+
+22
+00:00:58.021 --> 00:01:00.102
+a targeted display recheck is pending.
+
+23
+00:01:00.601 --> 00:01:01.123
+AuditSprite.
+
+24
+00:01:01.411 --> 00:01:02.148
+Catch the duplicate.
+
+25
+00:01:02.375 --> 00:01:03.186
+Keep the evidence.

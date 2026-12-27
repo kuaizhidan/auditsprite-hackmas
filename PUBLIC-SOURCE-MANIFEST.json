@@ -1,0 +1,87 @@
+{
+  "files": {
+    ".gitignore": {
+      "bytes": 146,
+      "sha256": "dda7794a7b689731770b3cd44b4de91e33c29ef47bf8fa0a117fb34af97768fd"
+    },
+    "DEMO-RECORDING-SCRIPT.md": {
+      "bytes": 1494,
+      "sha256": "34489b2f8dcc488475fb5bd7c6f775ae6cc5bb2007d737f24af72375642bf686"
+    },
+    "README.md": {
+      "bytes": 4992,
+      "sha256": "48d27e38700fd96fb297eb438fb305ba91263c5e3ba8ebf81c03ed2aa0432319"
+    },
+    "TRANSPORT-PROVENANCE.md": {
+      "bytes": 1588,
+      "sha256": "3b7f4783e773b3df8ac809b5af7a01ef85654d912a75bd4ea509c8782842ab92"
+    },
+    "auditsprite-fixture.json": {
+      "bytes": 264,
+      "sha256": "ebf1d6deca9d2aada2cc7cf96f8f0cd12b46853a7270ddf5de37b7110f01ac7e"
+    },
+    "binding-template.json": {
+      "bytes": 322,
+      "sha256": "1704b897af7167ded681993c74dd8bda201b24975aeaefb5d8131d0a62572043"
+    },
+    "connector_contract.py": {
+      "bytes": 3878,
+      "sha256": "ac4095e74b3628c90d13195ab35ea76e3fe449c09482c9afad3dd3e88f25b71c"
+    },
+    "connector_once.py": {
+      "bytes": 4082,
+      "sha256": "d06912980f83eaf29a595aa0e4ea22ba49c36e2dfee256cc916f31dee68bb9af"
+    },
+    "connector_read_recorded_path.py": {
+      "bytes": 4084,
+      "sha256": "b33b88b8e6538b7d24d593a2174855e96884ce7bf2e50820637531a80df84679"
+    },
+    "d_slice/app.css": {
+      "bytes": 4087,
+      "sha256": "1628314fc981abd057a69ca15aa99d0b2228b206c1ff64b36a1af7f52fe589b9"
+    },
+    "d_slice/app.js": {
+      "bytes": 6965,
+      "sha256": "e0acbe59ee38ce47e2e2e6f456b60d85bca1a3d93008f857fd9adf863df3a4c5"
+    },
+    "d_slice/core.py": {
+      "bytes": 9849,
+      "sha256": "ae49b74a1995b591029110d427ba3f69803a0588c380cb200d1da2a0addf125e"
+    },
+    "d_slice/index.html": {
+      "bytes": 2706,
+      "sha256": "62e8d3493c10a1a69af9ba1632e9f98c86d72aab84a99e9dea2e06239bb16eb9"
+    },
+    "d_slice/serve.py": {
+      "bytes": 3939,
+      "sha256": "70462ad3857ac6d4ce92073c9953a2b8d473ae92f98ce45e034b8776d19be75a"
+    },
+    "make_replay.py": {
+      "bytes": 1065,
+      "sha256": "d27ebe724ebc93aea4a9a34c3e67503ea3a3bb824f4b8f5d0e0a1e116033784a"
+    },
+    "recorded-demo.html": {
+      "bytes": 4565,
+      "sha256": "57f0cd753eed40f9241d33fcf2c6eacf8fdf7b68d0024e6c2f6cdb89dca7c621"
+    },
+    "recorded-evidence.json": {
+      "bytes": 1286,
+      "sha256": "2588cd4672097e940be7371b9fda3bc3aca81c4494c609d4f84636afe28e33d2"
+    },
+    "recorded_replay.py": {
+      "bytes": 8765,
+      "sha256": "62c6913f522c545039b22388dd403af6abf8c799dc644b25db22a18ee540e256"
+    },
+    "sprite_replay.py": {
+      "bytes": 3831,
+      "sha256": "833566748f2341df05ec5bd83887f6ca9e5bba1ac8d86b99c888e02fd8e91ef6"
+    },
+    "test_new_box_adapter.py": {
+      "bytes": 6532,
+      "sha256": "33267cec4bd53dd6e85cdc028e397f2b255f3cd73f3ae366910ad20f7bd3e0ce"
+    }
+  },
+  "kind": "public_source_file_manifest",
+  "recorded_product_replay": true,
+  "review_pending": true
+}

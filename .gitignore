@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.sqlite*
+.env*
+private-*
+*binding.local.json
+*discovery.local.json
+connector-attempt-*.json
+connector-result-*.json
+demo-run/

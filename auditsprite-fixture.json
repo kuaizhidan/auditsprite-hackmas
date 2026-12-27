@@ -1,0 +1,1 @@
+[{"amount_cents":4200,"receipt_id":"A","row_id":"A-01","source":"synthetic/receipt-a"},{"amount_cents":6800,"receipt_id":"B","row_id":"B-01","source":"synthetic/receipt-b"},{"amount_cents":6800,"receipt_id":"B","row_id":"B-02","source":"synthetic/receipt-b-copy"}]

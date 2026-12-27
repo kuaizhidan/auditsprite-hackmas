@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AuditSprite · 本地合成对账</title><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body><main class="shell">
+<header><div class="brand"><span class="mark">AS</span><div><h1>AuditSprite</h1><p>让每个结果，都有可追溯的凭据。</p></div></div><div class="chip">D · 合成产品切片</div></header>
+<div id="error" role="alert" hidden></div>
+<section class="banner"><div><small>原始批次 · 固定合成样例</small><h2 id="headline">读取运行记录…</h2><p id="subline">本地规则复核，不代表真实连接器或部署验收。</p></div><span id="badge" class="pill">未验证</span></section>
+<div class="totals" aria-label="金额对比"><div><label>助手提交的金额</label><strong id="submitted">—</strong><small>人为注入反例</small></div><div><label>规则核对金额</label><strong id="checked">—</strong><small>按票号去重 · 整数分运算</small></div><div><label>重复导致的差额</label><strong id="difference">—</strong><small>原始错误回执保留</small></div></div>
+<nav id="actions" aria-label="操作"><button id="action">加载中…</button><button id="reset" class="secondary">重置合成演示</button><button id="back" class="secondary" hidden>返回当前运行</button><span id="action-note" aria-live="polite"></span></nav>
+<div class="layout">
+<div>
+<section class="panel"><div class="panel-title"><h3>固定任务链</h3><small>三张任务 · 本地规则，不是 Tincan 实测</small></div><div id="tasks"></div></section>
+<section class="panel"><div class="panel-title"><h3>原始凭据</h3><small>虚构数据 · 点击任一行查看证据</small></div><div id="rows"></div><div class="tiny" id="fixture-hash"></div></section>
+</div>
+<div><section class="panel"><div class="panel-title"><h3>事件时间线</h3><small>每次写入都有序号和 UTC 时间</small></div><div id="events"></div></section>
+<section class="panel evidence"><div class="panel-title"><h3>单项证据</h3><small>不覆盖任何历史回执</small></div><div id="detail" aria-live="polite"><p>点击任务、凭据或时间线。</p></div></section></div>
+</div>
+<section class="panel footprint"><div><h3>运行证据闸</h3><p id="hold"></p><p class="tiny" id="run-info"></p></div><div><label for="archive">历史合成运行</label><select id="archive"></select></div></section>
+<footer>仅本机合成数据。没有外部请求、模型调用、账户或生产操作。完整竞赛验收仍待真实 Sprite 与 connector。</footer>
+</main></body></html>

@@ -1,0 +1,46 @@
+{
+  "audit": {
+    "deduplicated_total_cents": 11000,
+    "derived_from_actual_downloaded_rows": true,
+    "duplicate_cents": 6800,
+    "duplicate_row": "B-02",
+    "raw_sum_cents": 17800,
+    "retained_rows": [
+      "A-01",
+      "B-01"
+    ]
+  },
+  "boundary": {
+    "automatic_write_back_tested": false,
+    "fixture_only": true,
+    "is_live_connector": false,
+    "private_source_identifiers_omitted": true,
+    "real_model_called": false
+  },
+  "connector": {
+    "actual_http_status": 200,
+    "live_calls_by_replay": 0,
+    "provider": "Box",
+    "recorded_successful_reads": 1,
+    "response_phase_ms": 962,
+    "source_uploaded_manually_in_box_web": true,
+    "transport": "official Fly Sprites connector",
+    "write_calls_by_replay": 0
+  },
+  "fixture": {
+    "bytes": 264,
+    "sha256_match": true,
+    "synthetic": true
+  },
+  "history": {
+    "gateway_diagnostic_file_reads": 0,
+    "later_successful_file_reads": 1,
+    "original_replay_retained": true,
+    "prior_failed_file_read_attempts": 1,
+    "prior_failed_file_read_outcome": "timeout_no_verified_bytes"
+  },
+  "mode": "recorded_not_live",
+  "review_status": "targeted_display_recheck_pending",
+  "schema": "auditsprite_recorded_evidence_replay_v1",
+  "source": "redacted_actual_sprite_box_operator_evidence"
+}
