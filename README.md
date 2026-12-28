@@ -36,7 +36,7 @@ Only after a separately authorized bounded read may an operator add --execute-ap
 ## References
 [Fly Hack-mas](https://fly.io/hackmas/) · [Sprites connectors](https://docs.fly.io/sprites/sprites-2/connectors) · [Box download API](https://developer.box.com/guides/downloads/file)
 
-Pre-publication candidate. This package has made no public post, live public service or submission.
+Submitted to Fly Hack-mas on December 27, 2026. [Recorded demo](https://kuaizhidan.github.io/auditsprite-hackmas/) · [Entry post](https://x.com/cheinwilong/status/2137206165977416097). The static demo does not make a live connector request.
 
 ## Recorded product replay entry
 The read-only recorded_replay.py consumes mechanically derived recorded-evidence.json and renders the product main evidence page plus a read-only /api/recorded-state route (loopback only). Offline rendering: python -B recorded_replay.py --render-only my-recorded-demo.html. The page makes no network calls. To inspect locally: python -B recorded_replay.py --port 8080. One earlier actual recorded success, zero present-page reads, one earlier timeout, zero diagnostic file reads, unchanged original synthetic HOLD state. The public projection omits private source identity and hashes. No independent PASS is asserted by the renderer.
